@@ -198,11 +198,14 @@ a {
   background-size: cover;
   background-position: center;
   opacity: 0;
-  transition: opacity 0.9s ease;
+  transition: opacity 0.9s ease, transform 0.9s ease;
+  transform: scale(1.03);
+  will-change: opacity, transform;
 }
 
 .slide.active {
   opacity: 1;
+  transform: scale(1);
 }
 
 .slide::after {

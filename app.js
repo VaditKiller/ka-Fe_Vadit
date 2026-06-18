@@ -13,6 +13,7 @@ const checkoutButton = document.getElementById('checkout-button');
 const prevSlide = document.getElementById('prev-slide');
 const nextSlide = document.getElementById('next-slide');
 const slides = Array.from(document.querySelectorAll('.slide'));
+const responsiveBgElements = Array.from(document.querySelectorAll('[data-bg-desktop]'));
 let currentSlide = 0;
 let cart = {};
 
@@ -153,6 +154,16 @@ checkoutButton.addEventListener('click', () => {
   renderCart();
 });
 
+function setResponsiveBackgrounds() {
+  const isMobile = window.innerWidth <= 860;
+  responsiveBgElements.forEach(element => {
+    const url = isMobile ? element.dataset.bgMobile : element.dataset.bgDesktop;
+    if (url) {
+      element.style.backgroundImage = `url('${url}')`;
+    }
+  });
+}
+
 function showSlide(index) {
   slides.forEach((slide, idx) => {
     slide.classList.toggle('active', idx === index);
@@ -264,6 +275,11 @@ window.addEventListener('DOMContentLoaded', () => {
   renderCart();
   loadWeather();
   AOS.init({ duration: 900, once: true, easing: 'ease-out-cubic' });
+  setResponsiveBackgrounds();
+
+  window.addEventListener('resize', () => {
+    setResponsiveBackgrounds();
+  });
 
   if (mobileMenuToggle && navLinks) {
     mobileMenuToggle.addEventListener('click', () => {
