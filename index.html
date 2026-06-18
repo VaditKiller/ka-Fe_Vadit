@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ka-FÉ Vadit: café y pastelería con alma floral. Reserva, pide en línea y descubre recomendaciones según el clima." />
+  <meta property="og:title" content="ka-FÉ Vadit | Donde cada taza florece." />
+  <meta property="og:description" content="Café boutique inspirado en la rosa y la experiencia cálida del café. Pedidos online, reserva y clima local." />
+  <meta property="og:type" content="website" />
+  <title>ka-FÉ Vadit | Donde cada taza florece.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#home">
+        <span class="brand-mark">✿</span>
+        <span>
+          <span class="brand-name">ka-FÉ Vadit</span>
+          <small>Donde cada taza florece.</small>
+        </span>
+      </a>
+      <nav id="primary-navigation" class="nav-links" aria-label="Menú principal">
+        <a href="#about">Nosotros</a>
+        <a href="#menu">Menú</a>
+        <a href="#weather">Recomendación</a>
+        <a href="#contact">Contacto</a>
+      </nav>
+      <div class="actions">
+        <button type="button" id="mobile-menu-toggle" class="icon-button mobile-menu-button" aria-label="Abrir menú" aria-expanded="false" aria-controls="primary-navigation">☰</button>
+        <button id="theme-toggle" class="icon-button" aria-label="Cambiar tema">☾</button>
+        <a class="button button-primary" href="#menu">Ver menú</a>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="hero section-hero">
+        <div class="hero-slider" aria-label="Carrusel de imágenes de café y rosas">
+          <div class="slide active" style="background-image:url('https://images.unsplash.com/photo-1517685352821-92cf88aee5a5?auto=format&fit=crop&w=1200&q=80')">
+            <div class="slide-copy" data-aos="fade-up">
+              <span class="eyebrow">Café con alma</span>
+              <h1>Bienvenido a ka-FÉ Vadit</h1>
+              <p>Un refugio donde la elegancia de la rosa se une con cada sorbo de café. Reserva tu mesa o pide en línea.</p>
+              <div class="hero-actions">
+                <a class="button button-primary" href="#contact">Reservar mesa</a>
+                <a class="button button-secondary" href="#menu">Ir al menú</a>
+              </div>
+            </div>
+          </div>
+          <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1200&q=80')">
+            <div class="slide-copy" data-aos="fade-up">
+              <span class="eyebrow">Sabor floral</span>
+              <h1>Descubre sabores únicos</h1>
+              <p>Pastelería artesanal, cafés especiales y experiencias cálidas creadas para inspirar cada momento.</p>
+              <div class="hero-actions">
+                <a class="button button-primary" href="#menu">Pedir ahora</a>
+                <a class="button button-secondary" href="#weather">Recomendación</a>
+              </div>
+            </div>
+          </div>
+          <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1519741497581-6d3a73dd7c01?auto=format&fit=crop&w=1200&q=80')">
+            <div class="slide-copy" data-aos="fade-up">
+              <span class="eyebrow">Ambiente cálido</span>
+              <h1>Tu espacio para disfrutar</h1>
+              <p>Un lugar íntimo donde cada taza florece y cada momento se convierte en una memoria deliciosa.</p>
+              <div class="hero-actions">
+                <a class="button button-primary" href="#about">Conócenos</a>
+                <a class="button button-secondary" href="#menu">Ver carta</a>
+              </div>
+            </div>
+          </div>
+          <div class="slider-controls" aria-label="Controles del carrusel">
+            <button class="slider-button prev" id="prev-slide" aria-label="Slide anterior">‹</button>
+            <button class="slider-button next" id="next-slide" aria-label="Siguiente slide">›</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section section-about" data-aos="fade-up">
+        <div class="section-header">
+          <span class="eyebrow">Nuestra historia</span>
+          <h2>El café que florece con cada detalle</h2>
+        </div>
+        <div class="content-grid">
+          <div class="copy">
+            <p>En ka-FÉ Vadit, cada bebida y postre nace de la inspiración en la rosa y el calor de una experiencia artesanal. Nuestro propósito es ofrecer una propuesta de valor que combine estética, sabor y un ambiente que te haga sentir en casa.</p>
+            <ul class="features-list">
+              <li>Ingredientes seleccionados y tostado fresco.</li>
+              <li>Pastelería boutique con toque floral.</li>
+              <li>Pedidos online y reservas inmediatas.</li>
+            </ul>
+          </div>
+          <div class="image-card">
+            <div class="image-overlay">ka-FÉ Vadit</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="menu" class="section section-menu" data-aos="fade-up">
+        <div class="section-header">
+          <span class="eyebrow">Menú</span>
+          <h2>Sabores para cada estación</h2>
+        </div>
+        <div class="menu-grid" id="product-grid" aria-live="polite"></div>
+      </section>
+
+      <section id="weather" class="section section-weather" data-aos="fade-up">
+        <div class="section-header">
+          <span class="eyebrow">Recomendación del clima</span>
+          <h2>Elige tu bebida perfecta</h2>
+        </div>
+        <div class="weather-panel">
+          <div>
+            <p class="weather-label">Ubicación:</p>
+            <h3 id="weather-location">Cargando...</h3>
+            <p id="weather-summary">Consultando el clima local para sugerirte una bebida especial.</p>
+          </div>
+          <div class="weather-card">
+            <div class="weather-value" id="weather-temperature">--°C</div>
+            <p id="drink-recommendation">Una recomendación cálida llegará pronto.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-order" data-aos="fade-up">
+        <div class="section-header">
+          <span class="eyebrow">Carrito</span>
+          <h2>Tu pedido está listo</h2>
+        </div>
+        <div class="order-grid">
+          <div class="cart-panel" id="cart-panel">
+            <h3>Resumen del carrito</h3>
+            <div id="cart-items" class="cart-items"></div>
+            <div class="cart-summary">
+              <div>
+                <span>Total</span>
+                <strong id="cart-total">Bs. 0.00</strong>
+              </div>
+              <button id="checkout-button" class="button button-primary">Completar pedido</button>
+            </div>
+          </div>
+          <div class="info-card">
+            <h3>Cómo funciona</h3>
+            <p>Selecciona tus bebidas y postres favoritos. Ajusta la cantidad, revisa el total y completa tu pedido con un toque floral.</p>
+            <ul>
+              <li>Agrega productos desde el menú.</li>
+              <li>Modifica cantidades directamente.</li>
+              <li>El total se actualiza al instante.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-gallery" data-aos="fade-up">
+        <div class="section-header">
+          <span class="eyebrow">Galería</span>
+          <h2>Café en cada imagen</h2>
+        </div>
+        <div class="gallery-grid">
+          <figure class="gallery-card">
+            <figcaption>Café espresso con arte latte</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <figcaption>Ambiente cálido y moderno</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <figcaption>Pastelería y café artesanal</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="contact" class="section section-contact" data-aos="fade-up">
+        <div class="section-header">
+          <span class="eyebrow">Contacto</span>
+          <h2>Reserva tu experiencia</h2>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-copy">
+            <p>Reserva tu mesa o síguenos en redes sociales para descubrir eventos de café, promociones especiales y sabores exclusivos.</p>
+            <div class="contact-details">
+              <div>
+                <strong>Horario</strong>
+                <p>Lun - Dom: 7:00 - 22:00</p>
+              </div>
+              <div>
+                <strong>Ubicación</strong>
+                <p>Calle de la Rosa 87, Ciudad</p>
+              </div>
+            </div>
+            <div class="social-links" aria-label="Redes sociales">
+              <a href="https://www.facebook.com/kafevadit" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22 12C22 6.48 17.52 2 12 2S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H7.9v-2.89h2.54V9.8c0-2.51 1.49-3.89 3.77-3.89 1.09 0 2.23.2 2.23.2v2.45h-1.25c-1.23 0-1.61.76-1.61 1.54v1.85h2.74l-.44 2.89h-2.3V21.9C18.34 21.12 22 16.99 22 12z" fill="currentColor"/></svg>
+              </a>
+              <a href="https://www.instagram.com/kafevadit" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5A4.25 4.25 0 0 0 20.5 16.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5z" fill="currentColor"/><path d="M12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zm5.75-.88a1.12 1.12 0 1 1 0 2.25 1.12 1.12 0 0 1 0-2.25z" fill="currentColor"/></svg>
+              </a>
+              <a href="https://www.tiktok.com/@kafevadit" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+                <svg width="18" height="18" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M29.4 3.7c-1.5-.2-3.1-.2-4.6 0v9.8c1.3.1 2.6.4 3.8.8 1.3.5 2.4 1.1 3.4 2V8.2c-1.1-.4-2.2-.7-3.4-.9zm-8.9 15.8c0 3.7-3 6.7-6.7 6.7-2.4 0-4.5-1.3-5.6-3.3v9.4c1.5 1.4 3.4 2.3 5.5 2.5v2.9c-1.1-.1-2.2-.3-3.1-.7-1.7-.6-3.2-1.6-4.5-2.8-1.4-1.3-2.5-2.8-3.3-4.6-.9-2-1.4-4.2-1.4-6.4 0-4.3 1.8-8.3 4.9-11.1 3.1-2.8 7.3-4.2 11.6-4.2.4 0 .9 0 1.3.1v3.5H20.1c-3 0-5.8 1.4-7.7 3.7-2 2.3-3.2 5.3-3.2 8.4 0 4.3 1.8 8.3 4.9 11.1 2.5 2.3 5.8 3.6 9.2 3.6 3.8 0 7.4-1.7 9.8-4.7 2.5-3.1 3.7-7 3.2-10.8v-3.3c-1.3.8-2.6 1.4-4 1.8-1.4.4-2.9.6-4.4.6v-2c1.7 0 3.4-.3 5-1v-4.3c-1.4.5-2.8.8-4.3.8h-.1v-.1z" fill="currentColor"/>
+                  <path d="M25.9 12.4c0 1.8-1.5 3.2-3.3 3.2-1.8 0-3.3-1.4-3.3-3.2 0-1.8 1.5-3.2 3.3-3.2 1.8 0 3.3 1.4 3.3 3.2z" fill="currentColor" opacity="0.5"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+          <form class="contact-form" aria-label="Formulario de reserva">
+            <label>
+              Nombre
+              <input type="text" placeholder="Tu nombre" />
+            </label>
+            <label>
+              Correo
+              <input type="email" placeholder="ejemplo@mail.com" />
+            </label>
+            <label>
+              Fecha de visita
+              <input type="date" />
+            </label>
+            <button type="submit" class="button button-primary">Enviar consulta</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 ka-FÉ Vadit. Donde cada taza florece.</p>
+    </footer>
+  </div>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
